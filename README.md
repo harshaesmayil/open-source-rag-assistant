@@ -7,10 +7,11 @@ An open-source RAG (Retrieval-Augmented Generation) app that lets you ask questi
 ## Screenshots
 
 ### Main Interface
-![Main Interface](screenshots/main.png)
+<img width="1897" height="510" alt="Screenshot 2026-06-26 124138" src="https://github.com/user-attachments/assets/2f551911-46ec-425f-920d-b77bffb2c45e" />
 
 ### Answer with Sources and Evaluation Metrics
-![Answer with Sources](screenshots/answer.png)
+<img width="1897" height="818" alt="Screenshot 2026-06-26 124025" src="https://github.com/user-attachments/assets/1fa1f9e3-1be8-46b3-a5be-ed372e9659dd" />
+<img width="1900" height="902" alt="Screenshot 2026-06-26 124106" src="https://github.com/user-attachments/assets/b79f500e-fe83-427c-890b-4b62e715bb5e" />
 
 ---
 
@@ -98,4 +99,5 @@ Embedding model: sentence-transformers/all-MiniLM-L6-v2
 
 ## Author
 
-Built as part of an AI/ML learning curriculum covering RAG pipelines, LLM evaluation, and guardrails.
+**Harsha Esmayil**  
+[GitHub](https://github.com/harshaesmayil)
